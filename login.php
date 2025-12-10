@@ -180,6 +180,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 </div>
             </form>
             
+            <div style="text-align: center; margin-top: 12px;">
+                <a href="oauth_redirect.php" class="btn btn-register" style="display: inline-block;">
+                    Login with HR System SSO
+                </a>
+            </div>
+            
             <!-- REMOVE THIS IN PRODUCTION - Only for initial setup -->
             <div class="default-credentials">
                 <strong>⚠️ FIRST TIME SETUP ONLY:</strong><br>
